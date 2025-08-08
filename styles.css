@@ -1,0 +1,116 @@
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #181a1b;
+    color: #f3f3f3;
+    scroll-behavior: smooth;
+}
+
+header#hero {
+    background: linear-gradient(120deg, #232526 0%, #414345 100%);
+    color: #fff;
+    padding: 4em 2em 2em 2em;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+
+header#hero h1 {
+    font-size: 3em;
+    margin-bottom: 0.2em;
+    letter-spacing: 2px;
+}
+
+header#hero p {
+    font-size: 1.3em;
+    margin: 0.5em 0;
+}
+
+section {
+    background: #23272a;
+    margin: 2em auto;
+    border-radius: 12px;
+    max-width: 800px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    padding: 2em;
+}
+
+h2 {
+    color: #00bcd4;
+    margin-bottom: 1em;
+    letter-spacing: 1px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+}
+
+ul li {
+    background: #2c3136;
+    padding: 0.7em 1.5em;
+    border-radius: 20px;
+    font-weight: 500;
+    color: #00bcd4;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.project {
+    background: #202225;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    margin: 1em auto;
+    padding: 1.5em;
+    max-width: 350px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 8px 24px rgba(0,188,212,0.15);
+}
+
+.project img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+#contact a {
+    color: #00bcd4;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+#contact a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+footer {
+    background: #232526;
+    color: #aaa;
+    text-align: center;
+    padding: 1.5em 0;
+    margin-top: 3em;
+    border-top: 1px solid #333;
+    font-size: 1em;
+}
+
+@media (min-width: 900px) {
+    .project {
+        display: inline-block;
+        margin: 1.5em;
+        vertical-align: top;
+    }
+    #projects {
+        text-align: center;
+    }
+}
